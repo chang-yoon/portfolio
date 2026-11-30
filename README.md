@@ -10,7 +10,7 @@
 
 | 프로젝트 | 맡은 일 | 결과 |
 | --- | --- | --- |
-| [AI 태양광 패널 세척 드론](projects/solar-panel-cleaning-drone.md) | 팀장. 자율임무·LiDAR 거리제어 담당, 기체 설계·전장 통합 참여 | 비행시험에서 귀환·자동 착륙과 분사장치 구동 확인. WE-MEET에서 브라우저 대시보드 개발 |
+| [AI 태양광 패널 세척 드론](projects/solar-panel-cleaning-drone.md) | 팀장. 자율임무·LiDAR 거리제어 담당, 기체 설계·전장 통합 참여 | 비행시험에서 귀환·자동 착륙과 분사장치 구동 확인. WE-MEET에서 4노즐 분사부, 온보드 추론, 브라우저 대시보드 개발 |
 | [복합재 3D 프린팅 및 물성 평가](projects/composite-3d-printing.md) | 졸업연구 팀장. 시편 제작·굽힘시험·파단면 분석 공동 수행 | 평균 굽힘강도 **무첨가 60.59 MPa, KL 0.25 조건 116.79 MPa**. KL 0.25가 네 조건 중 가장 높음 |
 | [수직축 풍력터빈 익형 비교](projects/vertical-axis-wind-turbine.md) | 팀장. 기동성과 출력을 함께 평가하자고 제안 | 세 가지 익형을 해석하고 NACA 0015를 발표 설계안으로 선정 |
 
