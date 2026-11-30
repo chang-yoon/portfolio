@@ -10,11 +10,11 @@
 
 | 프로젝트 | 맡은 일 | 결과 |
 | --- | --- | --- |
-| [AI 태양광 패널 세척 드론](projects/solar-panel-cleaning-drone.md) | 자율임무와 LiDAR 거리제어 | 팀 비행시험에서 귀환·자동 착륙과 분사장치 구동 확인. 종합설계 경진대회 은상, 한이음 공모전 장려상 |
+| [AI 태양광 패널 세척 드론](projects/solar-panel-cleaning-drone.md) | 팀장 · 자율임무 및 LiDAR 거리제어 | 팀 비행시험에서 귀환·자동 착륙과 분사장치 구동 확인. 종합설계 경진대회 은상, 한이음 공모전 장려상 |
 | [복합재 3D 프린팅 및 물성 평가](projects/composite-3d-printing.md) | 졸업연구 팀장. 시편 제작·굽힘시험·파단면 분석 공동 수행 | 네 가지 배합 중 KL 0.25 조건에서 가장 높은 평균 굽힘강도 기록 |
-| [수직축 풍력터빈 익형 비교](projects/additional-projects.md#수직축-풍력터빈-익형-비교) | 팀장. 기동성과 출력을 함께 평가하자고 제안 | 세 가지 익형을 해석하고 NACA 0015를 발표 설계안으로 선정 |
+| [수직축 풍력터빈 익형 비교](projects/vertical-axis-wind-turbine.md) | 팀장. 기동성과 출력을 함께 평가하자고 제안 | 세 가지 익형을 해석하고 NACA 0015를 발표 설계안으로 선정 |
 
-[그 밖의 프로젝트](projects/additional-projects.md#회전목마-구동계-개념-설계) · 회전목마 구동계, 차량 진동 분석, 스마트팩토리 IoT
+[그 밖의 프로젝트](projects/additional-projects.md) · 회전목마 구동계, 차량 진동 분석, 스마트팩토리 IoT
 
 ## 수상
 
